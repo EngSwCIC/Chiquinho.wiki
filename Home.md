@@ -12,4 +12,4 @@ Você pode contribuir com os alunos da UnB compartilhando conteúdos e interagin
 - [Diogo Queiroz](https://github.com/diogoqds)
 - [Emmanuel Perotto](https://github.com/emmanuelperotto)
 - [João Gabriel](https://github.com/JoaoGabriel0511)
-- [Nicholas Marques](https://github.com/nicknish09
+- [Nicholas Marques](https://github.com/nicknish09)
