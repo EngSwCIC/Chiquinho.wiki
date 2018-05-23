@@ -1,5 +1,6 @@
 # Cards Escolhidos:
 - 5, 14,15, 20, 35
+
 **Pontuação total:**
 - 22 pontos
 A divisão ficou baseada na Sprint 1 onde foram trabalhados tópicos que derivavam de cards anteriores.
