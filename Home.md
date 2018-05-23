@@ -1,1 +1,15 @@
-Welcome to the Chiquinho wiki!
+Bem-vindo à wiki do Chiquinho
+![Chiquinho](https://i.imgur.com/4hWZV1X.png)
+# Chiquinho
+***
+Chiquinho (ou Chiquinho Guru) é um sistema de compartilhamento de conteúdo de matérias, avaliação de dificuldades e um lugar onde pessoas podem dar dicas sobre as matérias de graduação que tem que enfrentar na UnB. O sistema envolve diversos módulos, como o de avaliação de matérias, o de busca de cursos, professores da UnB, módulo de fóruns para comentários gerais sobre as matérias e conteúdos.
+
+# Contribua!
+***
+Você pode contribuir com os alunos da UnB compartilhando conteúdos e interagindo nos fóruns do Chiquinho, e lembre-se, tem alguma dúvida em uma matéria? Pergunta lá pro Chiquinho!
+
+# Colaboradores
+- [Diogo Queiroz](https://github.com/diogoqds)
+- [Emmanuel Perotto](https://github.com/emmanuelperotto)
+- [João Gabriel](https://github.com/JoaoGabriel0511)
+- [Nicholas Marques](https://github.com/nicknish09
