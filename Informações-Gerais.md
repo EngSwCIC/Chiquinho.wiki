@@ -1,9 +1,15 @@
 Bem-vindo à wiki do Chiquinho
 ![Chiquinho](https://i.imgur.com/4hWZV1X.png)
-# Chiquinho
+# O que é o Chiquinho?
 ***
 Chiquinho (ou Chiquinho Guru) é um sistema de compartilhamento de conteúdo de matérias, avaliação de dificuldades e um lugar onde pessoas podem dar dicas sobre as matérias de graduação que tem que enfrentar na UnB. O sistema envolve diversos módulos, como o de avaliação de matérias, o de busca de cursos, professores da UnB, módulo de fóruns para comentários gerais sobre as matérias e conteúdos.
 
+# Política de Branch
+***
+Cada feature a ser desenvolvida está sendo colocada com uma issue, então para desenvolver o código necessário nessa feature criamos uma branch com *número do card no ZenHub_breve_descrição_da_feature*. 
+
+Ex: 001_autenticacao_usuarios
+ 
 # Contribua!
 ***
 Você pode contribuir com os alunos da UnB compartilhando conteúdos e interagindo nos fóruns do Chiquinho, e lembre-se, tem alguma dúvida em uma matéria? Pergunta lá pro Chiquinho!
