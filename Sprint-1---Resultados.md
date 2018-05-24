@@ -1,3 +1,8 @@
+#Gráficos
+![sprint1_vlc](https://i.imgur.com/DMYhxcR.png)
+***
+![sprint1_bnd](https://i.imgur.com/ebTBQE3.png)
+***
 # Funcionalidades implementadas
 ***
 - Autenticação de Usuário
