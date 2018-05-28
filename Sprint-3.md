@@ -6,6 +6,8 @@ Duração: 15 dias
 
 Membros presentes: Diogo Queiroz, Emmanuel Perotto, João Gabriel Neves, Nicholas Marques
 Pontos planejados: 24 pontos
+
+
 Histórias a serem desenvolvidas:
 
 #6 - Como usuário não autenticado para saber sobre a dificuldade de uma matéria ao acessar uma matéria posso ver o nível de dificuldade daquela matéria segundo avaliações de outros usuários.
