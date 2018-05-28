@@ -21,6 +21,8 @@ Histórias a serem desenvolvidas:
 Papéis:
 
 Scrum Master: Diogo Queiroz
+
 Product Owner: Nicholas Marques,
+
 Desenvolvedores: Emmanuel Perotto, João Gabriel Neves
 
