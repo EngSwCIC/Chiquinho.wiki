@@ -6,7 +6,7 @@
 
 # Quais arquivos testar?
 
-- 012_comentarios_materia: 
+### 012_comentarios_materia: 
  * (BDD) Teste o arquivo comentarios_materia.feature localizado na pasta features/comentarios
  * Teste o arquivo com teste de model comment_spec.rb localizado na pasta spec/model
  * Teste o arquivo com teste de controller controller comments_controller_spec.rb localizado na pasta spec/controllers
