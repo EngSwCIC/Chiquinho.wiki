@@ -1,5 +1,5 @@
-| Branch                | Responsável   |
-|-----------------------|---------------|
-|012_comentarios_materia|Diogo Queiroz  |
-|                       |               |
-|                       |               | 
+| Nome da Branch        | Feature           |Responsável   |
+|-----------------------|-------------------|--------------|
+|012_comentarios_materia|comentarios_materia|Diogo Queiroz |
+|                       |                   |              |
+|                       |                   |              | 
