@@ -10,6 +10,8 @@ Cada feature a ser desenvolvida está sendo colocada com uma issue, então para 
 
 Ex: 001_autenticacao_usuarios
  
+# Padrão de código
+Utilizado a referência [Padrão Ruby](https://github.com/rubocop-hq/ruby-style-guide)
 # Contribua!
 ***
 Você pode contribuir com os alunos da UnB compartilhando conteúdos e interagindo nos fóruns do Chiquinho, e lembre-se, tem alguma dúvida em uma matéria? Pergunta lá pro Chiquinho!
