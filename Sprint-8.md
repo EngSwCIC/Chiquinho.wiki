@@ -10,6 +10,8 @@
 
 ## Planejamento
 
+**Épicos envolvidos:** 87.
+
 **Features a Serem desenvolvidas:** 74, 75
 
 ## Realizado
