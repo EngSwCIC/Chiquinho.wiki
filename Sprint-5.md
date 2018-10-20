@@ -23,15 +23,17 @@ Cada um dos requisitos possui sua issue com uma história de usuário. Aqueles c
 em Épicos foram devidamente configurados. Os cenários foram definidos nos arquivos .feature
 na pasta feature.
 
-**Features a serem desenvolvidas:** 60, 61, 62, 71, 72, 73, 74, 75, ??, ??. [COMPLETAR]
+**Épicos envolvidos:** 86, 87, 90.
+
+**Features a serem desenvolvidas:** 60, 61, 62, 71, 72, 73, 74, 75, 88, 89.
 
 Os seguintes alunos ficaram responsáveis por organizar o Zenhub/Github com as Issues e Épicos bem definidos
 * Hugo Fonseca: Todos.
 
 Os seguintes alunos ficaram responsáveis por desenvolver as seguintes histórias de usuário e cenários (.feature)
 * André Laranjeira: 71, 72, 73;
-* Luiz Antônio: 74, 75, ??; [COMPLETAR]
-* José Luiz: 60, 61, ??; [COMPLETAR]
+* Luiz Antônio: 74, 75, 88;
+* José Luiz: 60, 61, 89;
 * Victor André: 62.
 
 ## Informações do Grupo
