@@ -10,7 +10,9 @@
 
 ## Planejamento
 
-**Features a Serem desenvolvidas:** 71, 72, 73, ?? [COMPLETAR]
+**Épicos Envolvidos:** 86, 90.
+
+**Features a Serem desenvolvidas:** 71, 72, 73, 89.
 
 ## Realizado
 
