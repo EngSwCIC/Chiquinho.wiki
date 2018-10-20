@@ -16,4 +16,22 @@
 
 Nada ainda
 
-# Grupo 7
+# Grupo 07
+
+**Início:** 21/11/2018		
+
+**Término:** 04/11/2018
+
+**Scrum Master:** Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
+**Product Owner:** Caio Albuquerque Brandão 16/0003636(@Caiogoia) 
+**Developers:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro) 
+Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
+
+
+## Planejamento
+
+**Features a Serem desenvolvidas:** 
+Fazer o pull request do projeto.
+
+
+## Realizado
