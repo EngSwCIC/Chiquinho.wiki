@@ -50,3 +50,40 @@ Matrícula | Nome | Usuário Github
 
 --------------
 # Grupo 7
+Etapa de planejamento e definição de requisitos
+
+**Início:** 09/10/2018		
+
+**Término:** 20/10/2018
+
+**Scrum Master:** Caio Albuquerque Brandão 16/0003636(@Caiogoia)
+**Product Owner:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro)
+**Developers:** Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
+Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
+
+
+## Atividades da Sprint 5
+
+### Planejamento
+
+Para a sprint 05 ficou definida o planejamento das features a serem desenvolvidas no decorrer do semestre pelos integrantes do grupo 07 do segundo semestre de 2018.
+O plano de execução de cada sprint estará descrita em sua respectiva página desta Wiki.
+Ao final de cada sprint será gerado a documentação dos resultados alcançados por parte de cada integrante do grupo.
+
+### Definição dos requisitos
+
+**Épicos a serem desenvolvidos:** #76 Fórum
+**Features a serem desenvolvidas:** #63, #64, #65, #66, #67, #68, #69, #70
+
+
+Os seguintes alunos ficaram responsáveis por atualizar as histórias no Zenhub.
+* Douglas S.
+
+## Informações do Grupo
+### Branch de trabalho
+O grupo 07 irá trabalhar na branch grupo_07_master
+Padrão de branch: para cada feature a ser desenvolvida será aberta uma branch saindo da branch do grupo 07 com o nome da sprint em desenvolvimento + nome da feature 
+Ex: sprint_05_tela_tópicos
+
+
+======================================================================
