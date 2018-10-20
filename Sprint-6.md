@@ -10,7 +10,9 @@
 
 ## Planejamento
 
-**Features a Serem desenvolvidas:** 60, 61, 62, ?? [COMPLETAR]
+**Épicos envolvidos:** 90.
+
+**Features a Serem desenvolvidas:** 60, 61, 62, 88.
 
 ## Realizado
 
