@@ -25,9 +25,11 @@ Nada ainda
 **Término:** 06/11/2018
 
 **Scrum Master:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro)
+
 **Product Owner:** Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
+
 **Developers:** Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
-Caio Albuquerque Brandão 16/0003636(@Caiogoia)
+               Caio Albuquerque Brandão 16/0003636(@Caiogoia)
 
 ## Planejamento
 
@@ -38,6 +40,3 @@ Caio Albuquerque Brandão 16/0003636(@Caiogoia)
 * Gabriel R: #80
 
 ## Realizado
-
-
-======================================================================
