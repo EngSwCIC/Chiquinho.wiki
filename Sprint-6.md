@@ -29,6 +29,7 @@ Nada ainda
 **Product Owner:** Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
 
 **Developers:** Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
+
                Caio Albuquerque Brandão 16/0003636(@Caiogoia)
 
 ## Planejamento
