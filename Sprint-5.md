@@ -77,7 +77,8 @@ Ao final de cada sprint será gerado a documentação dos resultados alcançados
 ### Definição dos requisitos
 
 **Épicos a serem desenvolvidos:** #76 Fórum
-**Features a serem desenvolvidas:** #63, #64, #65, #66, #67, #68, #69, #70
+
+**Features a serem desenvolvidas:** #63, #64, #65, #66, #67, #68, #69, #70, #77, #78, #79, #80, #81, #82, #83, #84
 
 
 Os seguintes alunos ficaram responsáveis por atualizar as histórias no Zenhub.
