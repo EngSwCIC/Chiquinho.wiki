@@ -59,9 +59,11 @@ Etapa de planejamento e definição de requisitos
 **Término:** 20/10/2018
 
 **Scrum Master:** Caio Albuquerque Brandão 16/0003636(@Caiogoia)
+
 **Product Owner:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro)
+
 **Developers:** Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
-Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
+               Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
 
 
 ## Atividades da Sprint 5
@@ -87,5 +89,3 @@ O grupo 07 irá trabalhar na branch grupo_07_master
 Padrão de branch: para cada feature a ser desenvolvida será aberta uma branch saindo da branch do grupo 07 com o nome da sprint em desenvolvimento + nome da feature 
 Ex: sprint_05_tela_tópicos
 
-
-======================================================================
