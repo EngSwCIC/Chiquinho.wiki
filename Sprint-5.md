@@ -62,7 +62,7 @@ Etapa de planejamento e definição de requisitos
 
 **Product Owner:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro)
 
-**Developers:** Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis), Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
+**Developers:** Gabriel Teixeira Ribeiro 15/0126891 (@MoltenTheory), Gabriel Nazareno Halabi 15/0010290 (@GNGenesis)
 
 
 ## Atividades da Sprint 5
