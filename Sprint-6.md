@@ -26,13 +26,14 @@ Nada ainda
 
 **Scrum Master:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro)
 
-**Product Owner:** Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
+**Product Owner:** Gabriel Teixeira Ribeiro 15/0126891 (@MoltenTheory)
 
-**Developers:** Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory), Caio Albuquerque Brandão 16/0003636(@Caiogoia)
+**Developers:** Gabriel Nazareno Halabi 15/0010290 (@GNGenesis), Caio Albuquerque Brandão 16/0003636(@Caiogoia)
 
 ## Planejamento
 
-**Épicos envolvidos:** 90.
+**Épicos envolvidos:** 76.
+
 **Features a Serem desenvolvidas:** 
 * Caio A: #79
 * Douglas S: #80
