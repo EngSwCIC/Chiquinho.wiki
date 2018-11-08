@@ -1,4 +1,4 @@
-**# Grupo 07**
+# Grupo 07
 
 Na Sprint 6 conseguimos desenvolver todas as issues planejadas para essa sprint, apesar de que por termos tido dificuldade em defini-las na fase de planejamento, foi necessário alterá-las durante a sprint.
 
