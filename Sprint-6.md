@@ -13,14 +13,15 @@
 **Épicos envolvidos:** 90.
 
 **Features a Serem desenvolvidas:** 60, 61, 62, 88.
-* 60: Desenvolvedor: Victor; Revisadores: Luiz
-* 61: Desenvolvedor: Luiz; Revisadores: Hugo
-* 62: Desenvolvedor: André; Revisadores: José
-* 88: Desenvolvedor: José e Hugo; Revisadores: Andre
+* 60: **Desenvolvedor:** Victor; **Revisores:** Luiz
+* 61: **Desenvolvedor:** Luiz; **Revisores:** Hugo
+* 62: **Desenvolvedor:** André; **Revisores:** José
+* 88: **Desenvolvedor:** José e Hugo; **Revisores:** André
 
 ## Realizado
 
-Nada ainda
+Feature 61, 62 e 88.  
+Feature 60 parcialmente completa.
 
 # Grupo 07
 
