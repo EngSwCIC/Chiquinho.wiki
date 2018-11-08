@@ -16,8 +16,8 @@ GRÁFICOS
 
 Burndown report
 
-![burndown-sprint6](https://i.imgur.com/82c1HN1.png)
+![burndown-sprint6](https://i.imgur.com/tMD7s7i.png)
 
 Velocity
 
-![velocity-sprint6](https://i.imgur.com/tMD7s7i.png)
+![velocity-sprint6](https://i.imgur.com/FVxBSfw.png)
