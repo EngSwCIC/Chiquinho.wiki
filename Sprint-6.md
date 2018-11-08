@@ -32,10 +32,11 @@ Nada ainda
 
 ## Planejamento
 
+**Épicos envolvidos:** 90.
 **Features a Serem desenvolvidas:** 
-* Caio A: #77
-* Douglas S: #78
-* Gabriel N: #79
-* Gabriel R: #80
+* Caio A: #79
+* Douglas S: #80
+* Gabriel N: #81
+* Gabriel R: #78
 
 ## Realizado
