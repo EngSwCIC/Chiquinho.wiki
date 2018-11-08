@@ -13,6 +13,10 @@
 **Épicos envolvidos:** 90.
 
 **Features a Serem desenvolvidas:** 60, 61, 62, 88.
+* 60: Desenvolvedor: Victor; Revisadores: Luiz
+* 61: Desenvolvedor: Luiz; Revisadores: Hugo
+* 62: Desenvolvedor: André; Revisadores: José
+* 88: Desenvolvedor: José e Hugo; Revisadores: Andre
 
 ## Realizado
 
@@ -22,7 +26,7 @@ Nada ainda
 
 **Início:** 23/10/2018		
 
-**Término:** 06/11/2018
+**Término:** 08/11/2018
 
 **Scrum Master:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro)
 
