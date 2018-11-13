@@ -24,9 +24,9 @@ Nada ainda
 
 **Término:** 20/11/2018
 
-**Scrum Master:** Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
+**Scrum Master:** Gabriel Teixeira Ribeiro 15/0126891 (@MoltenTheory)
 
-**Product Owner:** Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
+**Product Owner:** Gabriel Nazareno Halabi 15/0010290 (@GNGenesis)
 
 **Developers:** Caio Albuquerque Brandão 16/0003636(@Caiogoia), Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro)
 
