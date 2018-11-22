@@ -2,7 +2,7 @@
 
 **Início:** 07/11/2018
 
-**Término:** 20/11/2018
+**Término:** 22/11/2018
 
 **Scrum Master:** Luiz Antônio
 
