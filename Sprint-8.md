@@ -1,8 +1,8 @@
 # Grupo 4
 
-**Início:** 21/11/2018
+**Início:** 22/11/2018
 
-**Término:** 04/12/2018
+**Término:** 06/12/2018
 
 **Scrum Master:** André Laranjeira
 
