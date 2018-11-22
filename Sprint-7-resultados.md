@@ -1,6 +1,9 @@
 # Grupo 04
 
-Nessa sprint desenvolvemos as features planejadas com seus testes dos épicos 86 e 90. Além disso, o desenvolvedor Victor resolveu suas pendências (testes do cucumber que falhavam na sprint anterior).
+Nessa sprint desenvolvemos as features planejadas com seus testes dos épicos 86 e 90. 
+
+Pendências resolvidas:
+#60 - O desenvolvedor Victor resolveu os testes do cucumber que falhavam na sprint anterior.
 
 Histórias desenvolvidas:
 
