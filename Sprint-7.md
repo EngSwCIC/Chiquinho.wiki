@@ -38,6 +38,6 @@ Nada ainda
 * Caio A: #84
 * Douglas S: #82
 * Gabriel N: #83
-* Gabriel R: #84
+* Gabriel R: #85
 
 ## Realizado
