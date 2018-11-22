@@ -11,14 +11,3 @@ Histórias desenvolvidas:
 #84 - Como usuário, na página principal do fórum, quero poder filtrar os tópicos por professor, matéria ou curso.
 
 #85 - Como usuário autenticado ou não, quero poder visualizar um post, bem como as respostas à este post.
-
-
-GRÁFICOS
-
-Burndown report
-
-![burndown-sprint6](https://i.imgur.com/tMD7s7i.png)
-
-Velocity
-
-![velocity-sprint6](https://i.imgur.com/FVxBSfw.png)
