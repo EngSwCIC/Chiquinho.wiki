@@ -1,3 +1,17 @@
+# Grupo 04
+
+Nessa sprint desenvolvemos as features planejadas com seus testes dos épicos 86 e 90
+
+Histórias desenvolvidas:
+
+#71 - Como usuário para me auxiliar a montar minha grade horária visualizarei cada uma das turmas e seus respectivos professores na página de matéria
+
+#72 - Como usuário para me auxiliar a montar minha grade horária poderei visualizar uma turma com seus detalhes
+
+#73 - Como usuário autenticado para montar e avaliar a dificuldade da minha grade horária poderei adicionar uma disciplina à grade horária a partir da página da turma
+
+#89 - Como usuario autenticado quero visualizar os professores melhores/piores avaliados na página do curso para obter informações
+
 # Grupo 07
 
 Na Sprint 7 não conseguimos desenvolver todas as issues planejadas para essa sprint, apesar de que por termos tido dificuldade em defini-las na fase de planejamento, foi necessário alterá-las durante a sprint.
