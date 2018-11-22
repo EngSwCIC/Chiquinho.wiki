@@ -14,9 +14,6 @@
 
 **Features a Serem desenvolvidas:** 71, 72, 73, 89.
 
-## Realizado
-
-Nada ainda
 
 # Grupo 07
 
