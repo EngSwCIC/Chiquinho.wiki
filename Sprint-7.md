@@ -14,6 +14,11 @@
 
 **Features a Serem desenvolvidas:** 71, 72, 73, 89.
 
+* 71: **Desenvolvedor:** André e Victor; **Revisores:** Hugo
+* 72: **Desenvolvedor:** José; **Revisores:** Luiz
+* 73: **Desenvolvedor:** Hugo; **Revisores:** Luiz
+* 89: **Desenvolvedor:** Luiz; **Revisores:** André
+
 
 # Grupo 07
 
