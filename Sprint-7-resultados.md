@@ -1,6 +1,6 @@
 # Grupo 04
 
-Nessa sprint desenvolvemos as features planejadas com seus testes dos épicos 86 e 90
+Nessa sprint desenvolvemos as features planejadas com seus testes dos épicos 86 e 90. Além disso, o desenvolvedor Victor resolveu suas pendências (testes do cucumber que falhavam na sprint anterior).
 
 Histórias desenvolvidas:
 
