@@ -35,9 +35,9 @@ Nada ainda
 ## Planejamento
 
 **Features a Serem desenvolvidas:** 
-* Caio A: #81
+* Caio A: #84
 * Douglas S: #82
 * Gabriel N: #83
-* Gabriel R: #84, #85
+* Gabriel R: #84
 
 ## Realizado
