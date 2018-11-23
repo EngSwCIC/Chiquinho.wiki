@@ -12,7 +12,11 @@
 
 **Épicos envolvidos:** 87.
 
-**Features a Serem desenvolvidas:** 74, 75
+**Features a Serem desenvolvidas:** 74, 75, 102
+
+* 74: **Desenvolvedores:** Victor; **Revisores:** André
+* 75: **Desenvolvedores:** Hugo; **Revisores:** Luiz
+* 102: **Desenvolvedores:** André, José e Luiz; **Revisores:** Hugo e Victor
 
 ## Realizado
 
