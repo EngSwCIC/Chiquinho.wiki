@@ -6,9 +6,13 @@ Chiquinho (ou Chiquinho Guru) é um sistema de compartilhamento de conteúdo de 
 
 # Política de Branch
 ***
-Cada feature a ser desenvolvida está sendo colocada com uma issue, então para desenvolver o código necessário nessa feature criamos uma branch com *número do card no ZenHub_breve_descrição_da_feature*. 
+Cada feature a ser desenvolvida está sendo colocada com uma issue, então para desenvolver o código necessário nessa feature criamos uma branch com *número_do_card_no_ZenHub_breve_descrição_da_feature*. 
 
 Ex: 001_autenticacao_usuarios
+
+Para a refatoração e documentação de uma ou mais features, criamos uma branch com o nome *refactoring_NúmeroDeFeature1_NúmeroDeFeature2*.
+
+Ex: refactoring_001_002 
  
 # Padrão de código
 Utilizado a referência [Padrão Ruby](https://github.com/rubocop-hq/ruby-style-guide)
