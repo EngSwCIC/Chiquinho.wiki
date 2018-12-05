@@ -10,10 +10,14 @@ Cada feature a ser desenvolvida está sendo colocada com uma issue, então para 
 
 Ex: 001_autenticacao_usuarios
 
-Para a refatoração e documentação de uma ou mais features, criamos uma branch com o nome *refactoring_NúmeroDeFeature1_NúmeroDeFeature2*.
+Para a refatoração de uma ou mais features, criamos uma branch com o nome *refactoring_NúmeroDeFeature1_NúmeroDeFeature2*.
 
 Ex: refactoring_001_002 
  
+Para a documentação de uma ou mais features, criamos uma branch com o nome *documenting_NúmeroDeFeature1_NúmeroDeFeature2*.
+
+Ex: documenting_001_002 
+
 # Padrão de código
 Utilizado a referência [Padrão Ruby](https://github.com/rubocop-hq/ruby-style-guide)
 # Contribua!
