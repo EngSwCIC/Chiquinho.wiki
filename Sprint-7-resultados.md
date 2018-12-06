@@ -18,7 +18,7 @@ Histórias desenvolvidas:
 
 # Grupo 07
 
-Na Sprint 7 não conseguimos desenvolver todas as issues planejadas para essa sprint, apesar de que por termos tido dificuldade em defini-las na fase de planejamento, foi necessário alterá-las durante a sprint.
+Na Sprint 7 conseguimos desenvolver todas as issues planejadas para essa sprint, apesar de que por termos tido dificuldade em defini-las na fase de planejamento, foi necessário alterá-las durante a sprint.
 
 Histórias desenvolvidas: 
 
