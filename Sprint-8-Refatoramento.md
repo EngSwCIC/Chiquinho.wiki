@@ -1,6 +1,7 @@
 # Grupo 07
 
 Na Sprint 8 fizemos o refatoramento das features desenvolvidas nas sprints 6 e 7
+
 Utilizamos as ferramentas Flog e Saikuro para obter o ABC score e a Complexidade Ciclomática, respectivamente, e procuramos minimzar estas duas estatísticas o máximo possível.
 
 Features refatoradas: 
@@ -9,3 +10,6 @@ Features refatoradas:
 Adicionalmente criamos com a ferramenta RDoc fizemos a documentação do código.
 
 Com o SimpleCov determinamos porcentagem do código coberto, que finalizou em 91.96%
+
+### SimpleCov
+![](https://i.imgur.com/2sDmjPd.png)
