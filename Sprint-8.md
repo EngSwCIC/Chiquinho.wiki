@@ -22,16 +22,13 @@ Nós refatoramos e documentamos todos os métodos feitos nas sprint 06 e 07. Al�
 
 **Término:** 04/11/2018
 
-**Scrum Master:** Gabriel Nazareno Halabi 15/0010290 (@MoltenTheory)
+**Scrum Master:** Gabriel Nazareno Halabi 15/0010290 (@GNGenesis)
 
 **Product Owner:** Caio Albuquerque Brandão 16/0003636(@Caiogoia) 
 
-**Developers:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro), Gabriel Teixeira Ribeiro 15/0126891 (@GNGenesis)
+**Developers:** Douglas Shiro Yokoyama 13/0024902 (@DouglasShiro), Gabriel Teixeira Ribeiro 15/0126891 (@MoltenTheory)
 
 
 ## Planejamento
 
-**Features a Serem desenvolvidas:** Finalizar documentação, realizar o pull request do que foi desenvolvido nas sprints 06 e 07.
-
-
-## Realizado
+**Refatoração, documentação, abc score e complexidade ciclomática das features.
