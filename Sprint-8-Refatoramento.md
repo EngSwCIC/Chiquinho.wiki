@@ -13,3 +13,12 @@ Com o SimpleCov determinamos porcentagem do código coberto, que finalizou em 91
 
 ### SimpleCov
 ![](https://i.imgur.com/2sDmjPd.png)
+
+### Complexidade Ciclomática
+![](https://i.imgur.com/S48WWim.png)
+
+### ABC Score
+![](https://i.imgur.com/VQaq5F9.png)
+
+### RDocs
+![](https://i.imgur.com/4H6T2SO.png)
