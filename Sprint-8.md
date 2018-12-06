@@ -14,7 +14,7 @@ Refatorar e documentar as features desenvolvidas nas sprints 06 e 07.
 
 ## Realizado
 
-Nada ainda
+Nós refatoramos e documentamos todos os métodos feitos nas sprint 06 e 07. Além disso, nós documentamos minimamente todos os métodos do projeto e implementamos a feature #74.
 
 # Grupo 07
 
