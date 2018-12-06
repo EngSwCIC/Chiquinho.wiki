@@ -24,3 +24,4 @@ A análise da complexidade ciclomática dos métodos do projeto foi feita por me
 
 A análise da cobertura dos testes foi feita por meio da gem 'simplecov'. Nessa sprint, nós garantimos que os arquivos de teste relativos às features _implementadas por esse grupo_ possuíam uma cobertura maior que 90% dos arquivos. Abaixo, temos a cobertura de alguns métodos gerada pela gem 'simplecov'.
 
+![](https://i.imgur.com/KMwobGm.jpg)
