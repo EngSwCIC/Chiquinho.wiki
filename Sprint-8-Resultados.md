@@ -1,0 +1,3 @@
+# Grupo 04
+
+Nós refatoramos e documentamos todos os métodos relacionados às features feitas nas sprints 06 e 07 por esse grupo (#60, #61, #62, #71, #72, #73, #88, #89), de forma que todos os métodos estavam dentro das especificações de documentação, porcentagem de cobertura de testes, pontuação ABC e complexidade ciclomática. Além disso, nós documentamos minimamente os demais métodos e classes presentes no projeto e implementamos a feature #74 com seus testes.
