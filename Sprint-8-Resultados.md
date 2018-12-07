@@ -60,4 +60,4 @@ Fizemos o cálculo da Complexidade Ciclomática com as gemas metric_fu e flog. N
 
 Através da gema simplecov calculamos a porcentagem da cobertura de testes realizadas pelo grupo, e garantimos que a mesma seria maior do que 90% **para as features implementadas**.
 
-![](https://i.imgur.com/KMwobGm.jpg)
+![](https://i.imgur.com/47WVYeH.png)
