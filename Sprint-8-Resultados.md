@@ -26,6 +26,7 @@ A análise da cobertura dos testes foi feita por meio da gem 'simplecov'. Nessa 
 
 ![](https://i.imgur.com/KMwobGm.jpg)
 
+--------------
 # Grupo 07
 
 Na Sprint 8 realizamos o refatoramento das features desenvolvidas nas sprints 6 e 7
