@@ -41,6 +41,8 @@ Adicionalmente fizemos a documentação do código com a ferramenta RDoc.
 
 E com o SimpleCov determinamos a porcentagem do código coberto.
 
+Lembrando que o código das features que implementamos se limita à controladora **Topics** e suas respectivas Views, Model e Helpers
+
 ## RDoc
 
 Utilizamos a gema RDoc para gerar a documentação das features implementadas. Procuramos manter os comentários concisos e úteis.
