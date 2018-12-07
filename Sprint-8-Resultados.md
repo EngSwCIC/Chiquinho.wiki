@@ -26,6 +26,8 @@ A análise da cobertura dos testes foi feita por meio da gem 'simplecov'. Nessa 
 
 ![](https://i.imgur.com/KMwobGm.jpg)
 
+
+
 --------------
 # Grupo 07
 
