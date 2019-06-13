@@ -18,6 +18,8 @@
 * Como usuário autenticado, quero editar um tópico de discussão criado por mim (#83);
 * Como usuário autenticado ou não, quero acessar o fórum geral que contém todos os tópicos (#78);
 
+**Desenvolvedores:**
+
 * (#79): **Desenvolvedor:** Iuri; 
 * (#82): **Desenvolvedor:** Lucas Mariano;
 * (#83): **Desenvolvedor:** Heitor;
