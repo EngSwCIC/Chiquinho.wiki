@@ -20,7 +20,7 @@
 
 **Desenvolvedores:**
 
-* (#79): **Desenvolvedor:** Iuri; 
-* (#82): **Desenvolvedor:** Lucas Mariano;
-* (#83): **Desenvolvedor:** Heitor;
-* (#78): **Desenvolvedor:** Gabriel Crespo;
+* (#79): **Desenvolvedor:** Iuri; **Testador:** Heitor
+* (#82): **Desenvolvedor:** Lucas Mariano; **Testador:** Lucas Mariano
+* (#83): **Desenvolvedor:** Heitor; **Testador:** Gabriel Crespo
+* (#78): **Desenvolvedor:** Gabriel Crespo; **Testador:** Iuri
