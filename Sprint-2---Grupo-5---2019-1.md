@@ -24,3 +24,6 @@
 * (#82): **Desenvolvedor:** Lucas Mariano; **Testador:** Lucas Mariano
 * (#83): **Desenvolvedor:** Heitor; **Testador:** Gabriel Crespo
 * (#78): **Desenvolvedor:** Gabriel Crespo; **Testador:** Iuri
+
+## Entrega
+A entrega da sprint será na branch **Development_Grupo5**
