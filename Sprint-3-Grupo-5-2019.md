@@ -1,29 +1,28 @@
 # Grupo 5
 
-**Início:** 30/05/2019
+**Início:** 14/06/2019
 
-**Término:** 14/06/2019
+**Término:** 28/06/2019
 
-**Scrum Master:** Heitor de Lima Belém
+**Scrum Master:** Gabriel Crespo
 
-**P.O.:** Gabriel Crespo
+**P.O.:** Heitor
 
 ## Planejamento
 
 **Épicos Envolvidos:** Fórum (#76).
 
 **Features a Serem desenvolvidas:**
-* Como usuário autenticado, quero criar um tópico de discussão no fórum geral (#79);
-* Como usuário autenticado, quero remover um tópico de discussão criado por mim (#82);
-* Como usuário autenticado, quero editar um tópico de discussão criado por mim (#83);
-* Como usuário autenticado ou não, quero acessar o fórum geral que contém todos os tópicos (#78);
+* Como usuário autenticado quero poder criar um post em um um tópico do fórum. (#65);
+* Como usuário autenticado quero deletar um post criado por mim. (#66);
+* Como usuário autenticado quero poder editar um post criado por mim. (#68);
+
 
 **Desenvolvedores:**
 
-* (#79): **Desenvolvedor:** Iuri; **Testador:** Heitor
-* (#82): **Desenvolvedor:** Lucas Mariano; **Testador:** Lucas Mariano
-* (#83): **Desenvolvedor:** Heitor; **Testador:** Gabriel Crespo
-* (#78): **Desenvolvedor:** Gabriel Crespo; **Testador:** Iuri
+* (#66 ): **Desenvolvedor:** Heitor; **Testador:** Heitor
+* (#68): **Desenvolvedor:** Gabriel Crespo; **Testador:** Gabriel Crespo
+* (#65): **Desenvolvedor:** Gabriel Crespo; **Testador:** Heitor
 
 ## Entrega
 A entrega da sprint será na branch **Development_Grupo5**
