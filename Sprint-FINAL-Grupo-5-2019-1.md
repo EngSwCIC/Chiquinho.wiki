@@ -6,22 +6,22 @@
 
 ## Planejamento
 ### **Features desenvolvidas na Primeira Sprint:**
-*Iuri*: Criar um tópico no fórum de discussão do curso.
+**Iuri**: Criar um tópico no fórum de discussão do curso.
 
-*Lucas*: Remover um tópico criado por mim no fórum de discussão do curso.
+**Lucas**: Remover um tópico criado por mim no fórum de discussão do curso.
 
-*Heitor*: Editar um tópico criado por mim no fórum de discussão do curso.
+**Heitor**: Editar um tópico criado por mim no fórum de discussão do curso.
 
-*Gabriel*: Acessar o fórum geral que contém todos os tópicos de discussões de todos os cursos.
+**Gabriel**: Acessar o fórum geral que contém todos os tópicos de discussões de todos os cursos.
 
 ### **Features desenvolvidas na Segunda Sprint**
-*Iuri*: Criar um comentário sobre um tópico do fórum do curso.
+**Iuri**: Criar um comentário sobre um tópico do fórum do curso.
 
-*Heitor*: Remover um comentário criado por mim sobre um tópico no fórum de discussão do curso. 
+**Heitor**: Remover um comentário criado por mim sobre um tópico no fórum de discussão do curso. 
 
-*Gabriel*: Editar um comentário criado por mim sobre um tópico no fórum de discussão do curso.
+**Gabriel**: Editar um comentário criado por mim sobre um tópico no fórum de discussão do curso.
 
-*Lucas*: Responder um comentário feito por algum usuário sobre um tópico.
+**Lucas**: Responder um comentário feito por algum usuário sobre um tópico.
 
 
 ## Entrega
