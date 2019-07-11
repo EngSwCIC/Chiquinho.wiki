@@ -6,7 +6,9 @@
 
 ## Planejamento
 ### **Features desenvolvidas na Primeira Sprint:**
-**Iuri**: Criar um tópico no fórum de discussão do curso.
+**Iuri**: 
+1. **Feature**: Criar um tópico no fórum de discussão do curso.
+2. **BDD**: Happy Path para a feature de Editar Tópico
 
 **Lucas**: Remover um tópico criado por mim no fórum de discussão do curso.
 
